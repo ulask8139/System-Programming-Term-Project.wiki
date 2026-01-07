@@ -5,7 +5,7 @@
 - Current progress: 
 - Reporting period: 12/12/2025 - 19/12/2025 
 
-Completed tasks as of now.
+## 2.Completed tasks as of now.
 
 # Student 1 (Project Manager):
 -Created base GitHub repository and organized it.
