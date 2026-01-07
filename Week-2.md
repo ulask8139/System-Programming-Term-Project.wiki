@@ -1,18 +1,18 @@
-Week 2 Report: Docker Container Creation
+### Week 2 Report: Docker Container Creation
 
-1.Project Overwiev
+## 1.Project Overview
 - Project Name: Student Information System
 - Current progress:
 - Reporting period: 19/12/2025 – 26/12/2025
 
-2.Completed tasks as of now.
+## 2.Completed tasks as of now.
 
-Student 1 (Project Manager):
+# Student 1 (Project Manager):
 -Checked all team members are using school emails for their Docker Hub and GitHub contributions.
 
-Student 2 (DevOps Engineer):
+# Student 2 (DevOps Engineer):
 -
 
-Student 3 (C++ Developer):
+# Student 3 (C++ Developer):
 -
 
