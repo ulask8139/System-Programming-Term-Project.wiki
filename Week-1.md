@@ -16,5 +16,9 @@
 -Created a Docker Hub account with school mail.
 
 # Student 3 (C++ Developer):
--
+-Planned project structure
+
+## Plan for Next Week
+- Create containers
+- Write Docker files
 
