@@ -11,8 +11,12 @@
 -Checked all team members are using school emails for their Docker Hub and GitHub contributions.
 
 # Student 2 (DevOps Engineer):
--
+-Created Dockerfile
 
 # Student 3 (C++ Developer):
--
+-Tested Docker setup
+-Helped debug containers
+
+## Plan
+- Start C++ coding
 
