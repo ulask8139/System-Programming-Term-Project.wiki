@@ -2,7 +2,7 @@
 
 ## 1.Project Overview
 - Project Name: Student Information System
-- Current progress:
+- Current progress:Working on it
 - Reporting Period: 26/12/2025 – 02/01/2026
 
 ## 2.Completed tasks as of now.
