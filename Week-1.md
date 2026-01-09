@@ -2,7 +2,7 @@
 
 ## 1.Project Overwiev
 - Project Name: Student Information System
-- Current progress: 
+- Current progress: Working on it
 - Reporting period: 12/12/2025 - 19/12/2025 
 
 ## 2.Completed tasks as of now.
