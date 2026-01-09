@@ -2,7 +2,7 @@
 
 ## 1.Project Overview
 - Project Name: Student Information System
-- Current progress:
+- Current progress:Done
 - Reporting period: 02/01/2026 – 09/01/2026
 
 ## 2.Completed tasks as of now.
@@ -12,8 +12,9 @@
 -Created the final Release.
 -Prepared the final presentation slides and the Live Demo script.
 # Student 2 (DevOps Engineer):
--
+-Final Docker push
 
 # Student 3 (C++ Developer):
--
+-Bug fixes
+-Code cleanup
 
